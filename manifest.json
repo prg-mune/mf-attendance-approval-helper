@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "MF勤怠承認チェック補助",
+  "version": "0.1.0",
+  "description": "MoneyForwardクラウド勤怠の承認前チェックを補助します。",
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://attendance.moneyforward.com/admin/workflow_requests/waiting*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "css": [
+        "src/content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": []
+}

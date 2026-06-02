@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="MF勤怠承認チェック補助">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="10" x2="108" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1677e8"/>
+      <stop offset="1" stop-color="#0f5fc6"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="39" y1="24" x2="91" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eaf4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="url(#bg)"/>
+  <circle cx="102" cy="28" r="14" fill="#38bdf8" opacity=".45"/>
+  <path d="M36 25h53c5 0 9 4 9 9v68c0 5-4 9-9 9H36c-5 0-9-4-9-9V34c0-5 4-9 9-9Z" fill="#0b4ba5" opacity=".28"/>
+  <path d="M33 21h55c5 0 9 4 9 9v69c0 5-4 9-9 9H33c-5 0-9-4-9-9V30c0-5 4-9 9-9Z" fill="url(#paper)"/>
+  <path d="M39 34h42M39 48h34M39 62h23" stroke="#7aa7d9" stroke-width="6" stroke-linecap="round"/>
+  <path d="M39 81h18" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M75 92 58 75l8-8 9 9 26-29 9 8-35 37Z" fill="#16a34a"/>
+  <path d="M75 92 58 75l8-8 9 9 26-29 9 8-35 37Z" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M75 92 58 75l8-8 9 9 26-29 9 8-35 37Z" fill="#16a34a"/>
+</svg>
